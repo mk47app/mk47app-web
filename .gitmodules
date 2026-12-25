@@ -1,0 +1,6 @@
+[submodule "prayog-skills"]
+	path = prayog-skills
+	url = https://github.com/drivestream-lab/prayog-skills.git
+[submodule "constitution"]
+	path = constitution
+	url = https://github.com/drivestream-lab/nextjs-bff-rules.git
